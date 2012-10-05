@@ -5,3 +5,4 @@ MyDomo is composed with 3 components (for the moment):
 * server: a MyHome Gateway simulator. Make you able to test your application
 
 
+[Eclipse configuration](https://github.com/arnauddegiuli/MyDomo/wiki/Eclipse-configuration)
