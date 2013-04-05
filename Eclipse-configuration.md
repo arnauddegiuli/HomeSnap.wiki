@@ -14,7 +14,32 @@ It is done with 4 steps:
 * org.apache.felix.gogo.command
 * org.apache.felix.gogo.runtime
 * org.apache.felix.gogo.shell
-* org.eclipse.equinos.console
+* org.eclipse.equinox.console
 * org.eclipse.osgi
 
 It should run!
+
+
+Experimental: for the web server (goal is to provide a web client to the engine)
+
+5. Configure another OSGi runtime in eclipse. Check that "Jetty Target Components" are installed. Else installed them (Help->Install New Software->Juno->EclipseRT Target Platform Components->Jetty Target Components)
+
+Run -> Run configurations -> new OSGi Framework (Web Server). => selection all workspace pluggin but for target platform only these one:
+
+* javax.servlet
+* org.apache.felix.gogo.command
+* org.apache.felix.gogo.runtime
+* org.apache.felix.gogo.shell
+* org.eclipse.equinox.console
+* org.eclipse.jetty.continuation
+* org.eclipse.jetty.deploy
+* org.eclipse.jetty.io
+* org.eclipse.jetty.osgi.boot
+* org.eclipse.jetty.security
+* org.eclipse.jetty.server
+* org.eclipse.jetty.servlet
+* org.eclipse.jetty.util
+* org.eclipse.jetty.webapp
+* org.eclipse.jetty.xml
+* org.eclipse.osgi
+* org.eclipse.osgi.services
