@@ -43,3 +43,6 @@ Run -> Run configurations -> new OSGi Framework (Web Server). => selection all w
 * org.eclipse.jetty.xml
 * org.eclipse.osgi
 * org.eclipse.osgi.services
+
+If you get the error: WARN:oejobis.DefaultJettyAtJettyHomeHelper:No default jetty started.
+Just increase the start level of MyDomoWebServer bundle
