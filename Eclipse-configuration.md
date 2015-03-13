@@ -48,3 +48,5 @@ If you get the error: WARN:oejobis.DefaultJettyAtJettyHomeHelper:No default jett
 Just increase the start level of MyDomoWebServer bundle
 
 another point: bundle org.eclipse.jetty.osgi.boot must be set to start level to 1
+
+to run another port: -Dorg.osgi.service.http.port=8080
